@@ -71,11 +71,13 @@ class PFD extends StatelessWidget {
             ],
           ),
         ),
-        SizedBox(
-          height: height,
-          width: width,
-          child: CustomPaint(
-            painter: AltitudeIndicatorPainter(altitude: altitude),
+        Padding(
+          padding: EdgeInsets.fromLTRB(width * 0.15, 0, 0, 0),
+          child: SizedBox(
+            height: height,
+            width: width,
+            child:   CustomPaint(
+              painter: AltitudeIndicatorPainter(altitude: altitude)),
           ),
         ),
         SizedBox(
