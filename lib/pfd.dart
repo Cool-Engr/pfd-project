@@ -14,16 +14,16 @@ class PFD extends StatelessWidget {
   final double height;
   final double width;
 
-  // const PFD(
-  //     {Key? key,
-  //     required this.roll,
-  //     required this.pitch,
-  //     required this.yaw,
-  //     required this.altitude,
-  //     required this.airSpeed,
-  //     this.height = 350,
-  //     this.width = 350})
-  //     : super(key: key);
+  const PFD(
+      {Key? key,
+      required this.roll,
+      required this.pitch,
+      required this.yaw,
+      required this.altitude,
+      required this.airSpeed,
+      this.height = 350,
+      this.width = 350})
+      : super(key: key);
 
   @override
   Widget build(BuildContext context) {
@@ -40,13 +40,13 @@ class PFD extends StatelessWidget {
                   painter: BackgroundAndPitchPainter(roll: roll, pitch: pitch),
                 ),
               ),
-              SizedBox(
-                height: height,
-                width: width,
-                child: CustomPaint(
-                  painter: YawCompassPainter(yaw: yaw),
-                ),
-              ),
+              // SizedBox(
+              //   height: height,
+              //   width: width,
+              //   child: CustomPaint(
+              //     painter: YawCompassPainter(yaw: yaw),
+              //   ),
+              // ),
               SizedBox(
                 height: height,
                 width: width,
